@@ -1,0 +1,4 @@
+interface:
+  display_name: "审片时间码字幕"
+  short_description: "把审片反馈转成独立字幕，检查时间越界、字幕重叠与版本混用"
+  default_prompt: "请用 $video-review-cues 将这份审片表按时间排序，核对版本和片长，先预览独立字幕。"
